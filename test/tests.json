@@ -1,0 +1,10 @@
+{
+    "analysis": {
+        "input": "analysis-input.txt",
+        "mode": "cor-disam"
+    },
+    "generation": {
+        "input": "generation-input.txt",
+        "mode": "cor-gener"
+    }
+}
