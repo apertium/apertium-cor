@@ -1,0 +1,3 @@
+^men<n><pl>$
+^margh<n><pl>$
+^horn<n><pl>$

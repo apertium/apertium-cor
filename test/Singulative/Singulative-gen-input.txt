@@ -1,0 +1,3 @@
+^eth<n><pl>$
+^ester<n><pl>$
+^beler<n><pl>$

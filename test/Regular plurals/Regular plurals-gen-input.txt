@@ -1,0 +1,8 @@
+^treth<n><pl>$
+^lyver<n><pl>$
+^daras<n><pl>$
+^elin<n><pl>$
+^gweus<n><pl>$
+^eglos<n><pl>$
+^er<n><pl>$
+^lew<n><pl>$

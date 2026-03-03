@@ -1,0 +1,14 @@
+^Lostya<v><pii><p1><sg>$
+^Lostya<v><pii><p2><sg>$
+^Lostya<v><pii><p3><sg>$
+^Lostya<v><pii><p1><pl>$
+^Lostya<v><pii><p2><pl>$
+^Lostya<v><pii><p3><pl>$
+^Lostya<v><pii><impers>$
+^Unya<v><pii><p1><sg>$
+^Unya<v><pii><p2><sg>$
+^Unya<v><pii><p3><sg>$
+^Unya<v><pii><p1><pl>$
+^Unya<v><pii><p2><pl>$
+^Unya<v><pii><p3><pl>$
+^Unya<v><pii><impers>$

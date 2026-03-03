@@ -1,0 +1,14 @@
+^settya<v><pres><p1><sg>$
+^settya<v><pres><p2><sg>$
+^settya<v><pres><p3><sg>$
+^settya<v><pres><p1><pl>$
+^settya<v><pres><p2><pl>$
+^settya<v><pres><p3><pl>$
+^settya<v><pres><impers>$
+^Fugya<v><pres><p1><sg>$
+^Fugya<v><pres><p2><sg>$
+^Fugya<v><pres><p3><sg>$
+^Fugya<v><pres><p1><pl>$
+^Fugya<v><pres><p2><pl>$
+^Fugya<v><pres><p3><pl>$
+^Fugya<v><pres><impers>$

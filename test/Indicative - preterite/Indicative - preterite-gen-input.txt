@@ -1,0 +1,14 @@
+^densel<v><ifi><p1><sg>$
+^densel<v><ifi><p2><sg>$
+^densel<v><ifi><p3><sg>$
+^densel<v><ifi><p1><pl>$
+^densel<v><ifi><p2><pl>$
+^densel<v><ifi><p3><pl>$
+^densel<v><ifi><impers>$
+^lewsel<v><ifi><p1><sg>$
+^lewsel<v><ifi><p2><sg>$
+^lewsel<v><ifi><p3><sg>$
+^lewsel<v><ifi><p1><pl>$
+^lewsel<v><ifi><p2><pl>$
+^lewsel<v><ifi><p3><pl>$
+^lewsel<v><ifi><impers>$
