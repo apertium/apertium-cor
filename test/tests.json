@@ -1,10 +1,1 @@
-{
-    "analysis": {
-        "input": "analysis-input.txt",
-        "mode": "cor-disam"
-    },
-    "generation": {
-        "input": "generation-input.txt",
-        "mode": "cor-gener"
-    }
-}
+{"analysis": {"input": "analysis-input.txt", "mode": "cor-disam"}, "generation": {"input": "generation-input.txt", "mode": "cor-gener"}, "-s plurals-morph": {"input": "-s plurals/-s plurals-morph-input.txt", "mode": "cor-morph"}, "-s plurals-gen": {"input": "-s plurals/-s plurals-gen-input.txt", "mode": "cor-gener"}, "-es plurals-morph": {"input": "-es plurals/-es plurals-morph-input.txt", "mode": "cor-morph"}, "-es plurals-gen": {"input": "-es plurals/-es plurals-gen-input.txt", "mode": "cor-gener"}, "irregular plurals-morph": {"input": "irregular plurals/irregular plurals-morph-input.txt", "mode": "cor-morph"}, "irregular plurals-gen": {"input": "irregular plurals/irregular plurals-gen-input.txt", "mode": "cor-gener"}}

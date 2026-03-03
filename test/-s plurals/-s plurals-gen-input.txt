@@ -1,0 +1,13 @@
+^book<n><pl>$
+^name<n><pl>$
+^computer<n><pl>$
+^house<n><pl>$
+^phone<n><pl>$
+^bread<n><pl>$
+^judge<n><pl>$
+^toy<n><pl>$
+^piano<n><pl>$
+^proof<n><pl>$
+^chief<n><pl>$
+^wife<n><pl>$
+^life<n><pl>$

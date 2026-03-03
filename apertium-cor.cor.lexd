@@ -19,6 +19,23 @@
 # Number morphology
 # <pl>     # Plural
 # <sg>     # Singular
+# <du>     # Dual 
+
+# Gender
+# <f>      # Feminine
+# <m>      # Masculine
+
+# Person
+# <p1>     # First person
+# <p2>     # Second person
+# <p3>     # Third person
+# <impers>     # Impersonal/Autonomus
+
+# Tense and mode
+# <pres>   # Present
+# <ifi>    # Preterite (past definite)
+# <pii>    # Imperfect
+
 
 # Other symbols
 # >        # Morpheme boundary
@@ -28,16 +45,17 @@
 ###############################################################################
 
 PATTERNS
-## Example inflection pattern:
-# NounRoot RegNounInfl
+Nouns
 Number
 Punctuation
+Verbs
+PATTERN Nouns
+NounRoot(1) [<n>:] NounRoot(3) [<sg>:]
+NounRoot(1):NounRoot(2) [<n>:] NounRoot(3) [<pl>:]
 
+PATTERN Verbs
+( V-Stems [<v><pres>:] V-Pres )[^[i,a,ya,el,yon,ul,he]]
 
-## Example inflection lexicon:
-# LEXICON RegNounInfl
-# <n><sg>:
-# <n><pl>:>s
 
 
 ###############################################################################
@@ -45,8 +63,81 @@ Punctuation
 ###############################################################################
 
 ## Example stem lexicon:
-# LEXICON NounRoot
-# house:house   # A noun
+LEXICON NounRoot(3)
+treth:treth     :trethow        <m>: # Beach
+iyver:iyver     :ivyerow        <m>: # Book
+daras:daras     :darasow        <m>: # Door
+kiger:kiger     :kigoryon       <m>: # Butcher
+deviser:deviser :devisoryon     <m>: # Inventor Male
+devisores:devisores :devisoresow <f>: #Inventor Female
+apa:apa         :apys           <m>: # Ape
+oula:oula       :oulys          <m>: # Owl
+
+
+LEXICON V-Pres
+
+<p1><sg>:>av[i]
+<p1><sg>:>av[a]
+<p1><sg>:>yav[ya]
+<p1><sg>:>av[el]
+<p1><sg>:>yav[yon]
+<p1><sg>:>o[ul]
+<p1><sg>:>hav[he]
+
+<p2><sg>:>ydh[i]
+<p2><sg>:>ydh[a]
+<p2><sg>:>ydh[ya]
+<p2><sg>:>ydh[el]
+<p2><sg>:>ydh[yon]
+<p2><sg>:>edh[ul]
+<p2><sg>:>hydh[he]
+
+<p3><sg>:>[i]
+<p3><sg>:>[a]
+<p3><sg>:>[ya]
+<p3><sg>:>[el]
+<p3><sg>:>[yon]
+<p3><sg>:>a[ul]
+<p3><sg>:>ha[he]
+
+<p1><pl>:>yn[i]
+<p1><pl>:>yn[a]
+<p1><pl>:>yn[ya]
+<p1><pl>:>yn[el]
+<p1><pl>:>yn[yon]
+<p1><pl>:>en[ul]
+<p1><pl>:>hyn[he]
+
+<p2><pl>:>owgh[i]
+<p2><pl>:>owgh[a]
+<p2><pl>:>yowgh[ya]
+<p2><pl>:>owgh[el]
+<p2><pl>:>yowgh[yon]
+<p2><pl>:>ewgh[ul]
+<p2><pl>:>howgh[he]
+
+<p3><pl>:>ons[i]
+<p3><pl>:>ons[a]
+<p3><pl>:>yons[ya]
+<p3><pl>:>ons[el]
+<p3><pl>:>yons[yon]
+<p3><pl>:>ons[ul]
+<p3><pl>:>hons[he]
+
+<impers>:>ir[i]
+<impers>:>ir[a]
+<impers>:>ir[ya]
+<impers>:>ir[el]
+<impers>:>ir[yon]
+<impers>:>er[ul]
+<impers>:>hir[he]
+
+LEXICON V-Stems
+
+gwari:gwar[i]    # "Play"
+rewi:rew[i]      # "Freeze"
+teudhi:teudh[i]  # "Thaw/Melt/Dissolve"
+
 
 
 PATTERN Number
