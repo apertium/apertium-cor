@@ -1,11 +1,53 @@
 Alphabet
- A B C Ç D E Ä F G H I J Ž K L M N Ň O Ö P R S Ş T U Ü W X Y Ý Z
- a b c ç d e ä f g h i j ž k l m n ň o ö p r s ş t u ü w x y ý z
- %{A%}:a %>:0  
- %{e%}:e 
- %{e%}:o
- %{a%}:a
- %{a%}:0
+ A B C Ç D E Ä F G H I J K L M N Ň O Ö P R Q S Ş T U Ü W X Y Ý Z
+ a b c ç d e ä f g h i j k l m n ň o ö p r q s ş t u ü w x y ý z
+
+
+!Standard Initial Mutations
+ %{P%}:p
+ %{P%}:b
+ %{P%}:f
+ %{C%}:g
+ %{C%}:h
+ %{K%}:k
+ %{K%}:g
+ %{K%}:h
+ %{T%}:t
+ %{T%}:d
+ %{T%}:j
+ %{T%}:t
+ %{Ch%}:d
+ %{Ch%}:j
+ %{Ch%}:t
+ %{h%}:h
+ %{h%}:0
+ %{B%}:b
+ %{B%}:v
+ %{B%}:p
+ %{G%}:w
+ %{G%}:c
+ %{G%}:k
+ %{G%}:q
+ %{D%}:d
+ %{D%}:t
+ %{M%}:v
+! Irregular Initial Mutations
+ %{F%}:v
+ %{F%}:h
+ %{S%}:z
+ %{D%}:n
+
+
+!NounRoot Vowel plural changes "tooth teeth"
+ %{a%}:e
+ %{o%}:e
+ %{i%}:e
+ 
+#Mutations
+%{m%_rad%}:0
+%{m%_soft%}:0 
+%{m%_asp%}:0 
+%{m%_hard%}:0
  ;
 
 Sets
@@ -13,7 +55,20 @@ Sets
 Vowel = A E Ä I O Ö U Ü Y Ý
         a e ä i o ö u ü y ý ;
 
+Mutations = %{m%_rad%} %{m%_soft%} %{m%_asp%} %{m%_hard%} ;
+
 Rules
+"Sneaky h's"
+%{h%}:h <=> %{T%}: _ [ :* - Mutations: ] %{m%_asp%}: .#. ;
+                        
+
+"Consonant X goes to Consonant Y"
+Cx:Cy <=> _ [ :* - Mutations: ] Mx: .#. ;
+      where Mx in ( %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_asp%} %{m%_asp%} %{m%_asp%})
+            Cx in ( %{K%}     %{T%}     %{B%}     %{K%}      %{T%}      %{B%}  %{K%}     %{T%}     %{B%})
+            Cy in (   k         t         b         g          d          v       h        t         b  )
+
+      matched ;
 
 "Remove suffix vowel with vowel-ending stem"
 i:0 <=> Vow %{VSUF%}:0 _ [ m | n ] ;
