@@ -25,12 +25,14 @@ Alphabet
  %{B%}:v
  %{B%}:p
  %{G%}:w
- %{G%}:c
+ %{G%}:g
  %{G%}:k
- %{G%}:q
+ %{G%}:0
  %{D%}:d
  %{D%}:t
  %{M%}:v
+ %{w%}:w
+ %{w%}:0
 ! Irregular Initial Mutations
  %{F%}:v
  %{F%}:h
@@ -55,20 +57,52 @@ Sets
 Vowel = A E Ä I O Ö U Ü Y Ý
         a e ä i o ö u ü y ý ;
 
+UnroundedVowels = I Y E A 
+                   i y e a ;
+
+RoundedVowels = O U 
+                 o u ;
+
+
 Mutations = %{m%_rad%} %{m%_soft%} %{m%_asp%} %{m%_hard%} ;
 
 Rules
 "Sneaky h's"
 %{h%}:h <=> %{T%}: _ [ :* - Mutations: ] %{m%_asp%}: .#. ;
-                        
+            %{D%}: _ [ :* - Mutations: ] %{m%_soft%}: .#. ;                        
+            %{Ch%}: _ [ :* - Mutations: ] %{m%_rad%}: .#.  ;                       
+            %{Ch%}: _ [ :* - Mutations: ] %{m%_asp%}: .#.   ;                      
+            %{Ch%}: _ [ :* - Mutations: ] %{m%_hard%}: .#.  ;                       
+            %{Ch%}: _ [ :* - Mutations: ] %{m%_hard%}: .#. ; 
+
+"Sneaky w's"
+%{w%}:0 <=> %{G%}: _ [ :* - Mutations: ] %{m%_soft%}: .#. ;
+
 
 "Consonant X goes to Consonant Y"
 Cx:Cy <=> _ [ :* - Mutations: ] Mx: .#. ;
-      where Mx in ( %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_asp%} %{m%_asp%} %{m%_asp%})
-            Cx in ( %{K%}     %{T%}     %{B%}     %{K%}      %{T%}      %{B%}  %{K%}     %{T%}     %{B%})
-            Cy in (   k         t         b         g          d          v       h        t         b  )
+      where Mx in ( %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_rad%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_soft%} %{m%_asp%} %{m%_asp%} %{m%_asp%} %{m%_asp%} %{m%_asp%} %{m%_asp%} %{m%_asp%} %{m%_asp%} %{m%_hard%} %{m%_hard%} %{m%_hard%} %{m%_hard%} %{m%_hard%} %{m%_hard%} %{m%_hard%} %{m%_hard%} )
+            Cx in ( %{K%}      %{T%}      %{B%}      %{P%}      %{D%}      %{M%}      %{C%}      %{Ch%}      %{K%}       %{T%}       %{B%}       %{P%}      %{D%}       %{M%}       %{C%}       %{Ch%}      %{K%}      %{T%}      %{B%}      %{P%}      %{D%}      %{M%}      %{C%}      %{Ch%}     %{K%}       %{T%}       %{B%}       %{P%}       %{D%}       %{M%}       %{C%}       %{Ch%}      )
+            Cy in (   k          t          b          p          d          m          c          ch          g           d           v           b          d           v           g           j           h          t          b          p          d          m          h          c          k           t           p           p           t           m           c           c         )
 
       matched ;
+
+"G goes to Consonant Y"
+Cx:Cy <=> _ [ :UnroundedVowels | :l | [ :r :UnroundedVowels ]] [ :* - Mutations: ] Mx: .#. ;
+      where Mx in ( %{m%_rad%}  %{m%_soft%}  %{m%_asp%}  %{m%_hard%}  )
+            Cx in ( %{G%}       %{G%}        %{G%}       %{G%}  )
+            Cy in (   g           0            g           k    )
+
+      matched ;
+
+"G goes to a different Consonant Y"
+Cx:Cy <=> _ [ :RoundedVowels | [ :r :RoundedVowels ] | %{w%}: ] [ :* - Mutations: ] Mx: .#. ;
+      where Mx in ( %{m%_rad%}  %{m%_soft%}  %{m%_asp%}  %{m%_hard%}  )
+            Cx in ( %{G%}       %{G%}        %{G%}       %{G%}  )
+            Cy in (   g           w            g           k    )
+
+      matched ;
+
 
 "Remove suffix vowel with vowel-ending stem"
 i:0 <=> Vow %{VSUF%}:0 _ [ m | n ] ;

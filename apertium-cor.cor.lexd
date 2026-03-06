@@ -69,15 +69,41 @@ LEXICON Mutations
 
 ## Example stem lexicon:
 LEXICON NounRoot(3)
-treth:treth     :trethow        <m>: # Beach
-iyver:iyver     :ivyerow        <m>: # Book
-daras:daras     :darasow        <m>: # Door
-kiger:{K}iger   :{K}igoryon       <m>: # Butcher
-deviser:deviser :devisoryon     <m>: # Inventor Male
-devisores:devisores :devisoresow <f>: #Inventor Female
-apa:apa         :apys           <m>: # Ape
-oula:oula       :oulys          <m>: # Owl
-tas:{T}{h}as    :{T}{h}asow          <m>: # Father
+treth:{T}reth               :{T}rethow          <m>: # Beach
+iyver:iyver                 :ivyerow            <m>: # Book
+daras:{D}aras               :{D}arasow          <m>: # Door
+kiger:{K}iger               :{K}igoryon         <m>: # Butcher
+deviser:{D}eviser           :{D}evisoryon       <m>: # Inventor Male
+devisores:{D}evisores       :{D}evisoresow      <f>: # Inventor Female
+apa:apa                     :apys               <m>: # Ape
+oula:oula                   :oulys              <m>: # Owl
+tas:{T}{h}as                :{T}{h}asow         <m>: # Father
+gwarier:{G}{w}arier         :{G}{w}arieryon     <m>: # Actor
+gwariores:{G}{w}ariores     :{G}{w}arioresow    <f>: # Actress
+gallos:{G}allos             :{G}allosow         <m>: # Ability
+ger:{G}er                   :{G}eryow           <m>: # Word
+glow:{G}low                 :{G}lowen           <f>: # Coal
+gras:{G}ras                 :{G}rassow          <m>: # Grace
+gour:{G}our                 :{G}wer             <m>: # Husband
+gitar:{G}itar               :{G}itaryow         <m>: # Guitar
+kenedhel:{K}enedhel         :{K}enedhlow        <f>: # Nation
+bulhorn:{B}ulhorn           :{B}ulhornes        <m>: # Snail
+bore:{B}ore                 :0                  <m>: # Morning
+bogh:{B}owgh                :{B}oghow           <f>: # Cheek
+pal:{P}al                   :{P}alyow           <f>: # Spade
+pehas:{P}ehas               :{P}ehosow          <m>: # Sin
+dydh:{D}ydh                 :{D}edhyow          <m>: # Day
+duryen:{D}uryen             :0                  <m>: # East
+dren:{D}ren                 :{D}reyn            <m>: # Thorn
+magel:{M}agel               :{M}aglow           <f>: # Entalnglement or Mesh
+mol:{M}ol                   :{M}olyow           <m>: # Clot
+cath:{C}ath                 :{C}athes           <f>: # Cat
+choklet:{Ch}{h}oklet        :{Ch}{h}oklets      <m>: # Chocolate
+chy:{Ch}{h}y                :{Ch}{h}iow         <m>: # House
+
+
+
+
 
 LEXICON V-Pres
 
@@ -197,22 +223,27 @@ LEXICON V-Preterite
 
 LEXICON V-Stems
 
-gwari:gwar[i]            # "Play"
-rewi:rew[i]              # "Freeze"
-teudhi:teudh[i]          # "Thaw/Melt/Dissolve"
-tomma:tomm[a]            # "Warm Up"
-desegha:desegh[a]        # "Dry Up"
-eva:ev[a]                # "Drink"
-rastella:rastell[a]      # "Grill"
-settya:sett[ya]          # "Set/Place"
-fugya:fug[ya]            # "Forge"
-densel:dens[el]          # "Munch/Crunch"
-lewsel:lews[el]          # "Loosen"
-duhe:du[he]              # "Blacken"
-tommhe:tomm[he]          # "Heat/Warm"
-keslowenhe:keslowen[he]  # "Congratulate"
-
-
+gwari:{G}war[i]             # "Play"
+rewi:rew[i]                 # "Freeze"
+teudhi:{T}eudh[i]           # "Thaw/Melt/Dissolve"
+tomma:{T}omm[a]             # "Warm Up"
+desegha:{D}esegh[a]         # "Dry Up"
+eva:ev[a]                   # "Drink"
+rastella:rastell[a]         # "Grill"
+settya:sett[ya]             # "Set/Place"
+fugya:fug[ya]               # "Forge"
+densel:{D}ens[el]           # "Munch/Crunch"
+lewsel:lews[el]             # "Loosen"
+duhe:{D}u[he]               # "Blacken"
+tommhe:{T}omm[he]           # "Heat/Warm"
+keslowenhe:{K}eslowen[he]   # "Congratulate"
+pegha:{P}egh[a]             # "Sin/Offend"
+bagha:{B}agh[a]             # "Trap"
+brewi:{B}rew[i]             # "Bruise"
+menhe:{M}en[he]             # "Petify"
+mola:{M}ol[a]               # "Clot"
+chanjya:{Ch}{h}anj[ya]      # "Change"
+kuntel:{K}unt[el]           # "Collect"
 
 PATTERN Number
 Numeral [<num>:]
