@@ -1,0 +1,8 @@
+[CiwPS9OLSb4u#0] ^Devisoryon/*Devisoryon$
+[/CiwPS9OLSb4u]
+[PGHmPogBsO-f#0] ^apys/apa<n><m><pl><m_soft>/apa<n><m><pl><m_rad>/apa<n><m><pl><m_asp>/apa<n><m><pl><m_hard>$
+[/PGHmPogBsO-f]
+[TBtIheGMh_5E#0] ^oulys/oula<n><m><pl><m_soft>/oula<n><m><pl><m_rad>/oula<n><m><pl><m_asp>/oula<n><m><pl><m_hard>$
+[/TBtIheGMh_5E]
+[zYa1xxQJyBlf#0] ^Kigoryon/kiger<n><m><pl><m_rad>/kiger<n><m><pl><m_hard>$
+[/zYa1xxQJyBlf]

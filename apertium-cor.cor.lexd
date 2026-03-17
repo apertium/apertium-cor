@@ -49,12 +49,14 @@ Nouns
 Number
 Punctuation
 Verbs
+#Pronoun
 PATTERN Nouns
 NounRoot(1) [<n>:] NounRoot(3) [<sg>:] Mutations
 NounRoot(1):NounRoot(2) [<n>:] NounRoot(3) [<pl>:] Mutations
 
 PATTERN Verbs
-( V-Stems [<v><pres>:] V-Pres )[^[i,a,ya,el,yon,ul,he]]
+( V-Stems [<v><pres>:] V-Pres Mutations )[^[i,a,ya,el,yon,ul,he]]
+( V-Stems [<v><ifi>:] V-Preterite Mutations )[^[i,a,ya,el,yon,ul,he]]
 
 LEXICON Mutations
 <m_rad>:{m_rad}
@@ -100,7 +102,7 @@ mol:{M}ol                   :{M}olyow           <m>: # Clot
 cath:{C}ath                 :{C}athes           <f>: # Cat
 choklet:{Ch}{h}oklet        :{Ch}{h}oklets      <m>: # Chocolate
 chy:{Ch}{h}y                :{Ch}{h}iow         <m>: # House
-
+gweus:{G}weus               :{G}{w}eusyow       <m>: # Lip
 
 
 
@@ -130,6 +132,7 @@ LEXICON V-Pres
 <p3><sg>:>[yon]
 <p3><sg>:>a[ul]
 <p3><sg>:>ha[he]
+
 
 <p1><pl>:>yn[i]
 <p1><pl>:>yn[a]
@@ -176,7 +179,7 @@ LEXICON V-Preterite
 <p2><sg>:>ydh[i]
 <p2><sg>:>ydh[a]
 <p2><sg>:>ydh[ya]
-<p2><sg>:>ydh[el]
+<p2><sg>:>sys[el]
 <p2><sg>:>ydh[yon]
 <p2><sg>:>edh[ul]
 <p2><sg>:>hydh[he]
@@ -184,7 +187,7 @@ LEXICON V-Preterite
 <p3><sg>:>[i]
 <p3><sg>:>[a]
 <p3><sg>:>[ya]
-<p3><sg>:>[el]
+<p3><sg>:>is[el]
 <p3><sg>:>[yon]
 <p3><sg>:>a[ul]
 <p3><sg>:>ha[he]
@@ -216,7 +219,7 @@ LEXICON V-Preterite
 <impers>:>ir[i]
 <impers>:>ir[a]
 <impers>:>ir[ya]
-<impers>:>ir[el]
+<impers>:>is[el]
 <impers>:>ir[yon]
 <impers>:>er[ul]
 <impers>:>hir[he]
@@ -225,17 +228,17 @@ LEXICON V-Stems
 
 gwari:{G}war[i]             # "Play"
 rewi:rew[i]                 # "Freeze"
-teudhi:{T}eudh[i]           # "Thaw/Melt/Dissolve"
-tomma:{T}omm[a]             # "Warm Up"
-desegha:{D}esegh[a]         # "Dry Up"
+teudhi:{T}{h}eudh[i]           # "Thaw/Melt/Dissolve"
+tomma:{T}{h}omm[a]             # "Warm Up"
+desegha:{D}{h}esegh[a]         # "Dry Up"
 eva:ev[a]                   # "Drink"
 rastella:rastell[a]         # "Grill"
 settya:sett[ya]             # "Set/Place"
 fugya:fug[ya]               # "Forge"
-densel:{D}ens[el]           # "Munch/Crunch"
+densel:{D}{h}ens[el]           # "Munch/Crunch"
 lewsel:lews[el]             # "Loosen"
-duhe:{D}u[he]               # "Blacken"
-tommhe:{T}omm[he]           # "Heat/Warm"
+duhe:{D}{h}u[he]               # "Blacken"
+tommhe:{T}{h}omm[he]           # "Heat/Warm"
 keslowenhe:{K}eslowen[he]   # "Congratulate"
 pegha:{P}egh[a]             # "Sin/Offend"
 bagha:{B}agh[a]             # "Trap"
@@ -252,7 +255,74 @@ LEXICON Numeral
 /([0123456789])+/
 /([0123456789])+[.,]([0123456789])+/
 
+PATTERN Pronoun
+
+LEXICON Pronoun
+# --- First Person Singular ---
+my:my<prn><subj><p1><sg>
+vy:my<prn><enc><p1><sg>
+evy:my<prn><emph><p1><sg>
+ma:my<prn><red><p1><sg>
+a:my<prn><red><p1><sg>
+'m:my<prn><inf><p1><sg>
+ow:my<prn><pos><p1><sg><mut-asp>
+
+# --- Second Person Singular ---
+ty:ty<prn><subj><p2><sg>
+jy:ty<prn><enc><p2><sg>
+sy:ty<prn><enc><p2><sg>
+tejy:ty<prn><emph><p2><sg>
+ta:ty<prn><red><p2><sg>
+a:ty<prn><red><p2><sg>
+'th:ty<prn><inf><p2><sg><mut-mix>
+dha:ty<prn><pos><p2><sg><mut-soft>
+
+# --- Third Person Singular (Masculine) ---
+ev:ev<prn><subj><p3><m><sg>
+ev:ev<prn><enc><p3><m><sg>
+eev:ev<prn><emph><p3><m><sg>
+va:ev<prn><red><p3><m><sg>
+a:ev<prn><red><p3><m><sg>
+'n:ev<prn><inf><p3><m><sg>
+y:ev<prn><pos><p3><m><sg><mut-soft>
+
+# --- Third Person Singular (Feminine) ---
+hi:hi<prn><subj><p3><f><sg>
+hi:hi<prn><enc><p3><f><sg>
+hyhi:hi<prn><emph><p3><f><sg>
+'s:hi<prn><inf><p3><f><sg>
+hy:hi<prn><pos><p3><f><sg><mut-asp>
+
+# --- First Person Plural ---
+ni:ni<prn><subj><p1><pl>
+ni:ni<prn><enc><p1><pl>
+nyni:ni<prn><emph><p1><pl>
+'gan:ni<prn><inf><p1><pl>
+'n:ni<prn><inf><p1><pl>
+agan:ni<prn><pos><p1><pl>
+'gan:ni<prn><pos><p1><pl>
+
+# --- Second Person Plural ---
+hwi:hwi<prn><subj><p2><pl>
+hwi:hwi<prn><enc><p2><pl>
+hwyhwi:hwi<prn><emph><p2><pl>
+'gas:hwi<prn><inf><p2><pl>
+'s:hwi<prn><inf><p2><pl>
+agas:hwi<prn><pos><p2><pl>
+'gas:hwi<prn><pos><p2><pl>
+
+# --- Third Person Plural ---
+i:i<prn><subj><p3><pl>
+i:i<prn><enc><p3><pl>
+ynsi:i<prn><emph><p3><pl>
+'s:i<prn><inf><p3><pl>
+aga:i<prn><pos><p3><pl><mut-asp>
+'ga:i<prn><pos><p3><pl><mut-asp>
+
+
+
 LEXICON Punctuation
+
 
 .<sent>:.
 ..<sent>:..

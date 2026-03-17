@@ -50,6 +50,8 @@ Alphabet
 %{m%_soft%}:0 
 %{m%_asp%}:0 
 %{m%_hard%}:0
+
+%>:0
  ;
 
 Sets

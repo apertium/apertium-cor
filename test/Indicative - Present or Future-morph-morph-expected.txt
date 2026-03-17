@@ -1,0 +1,28 @@
+[-1iOTUex72qT#0] ^fugir/fugya<v><pres><impers><m_soft>/fugya<v><pres><impers><m_rad>/fugya<v><pres><impers><m_asp>/fugya<v><pres><impers><m_hard>/fugya<v><ifi><impers><m_soft>/fugya<v><ifi><impers><m_rad>/fugya<v><ifi><impers><m_asp>/fugya<v><ifi><impers><m_hard>$
+[/-1iOTUex72qT]
+[5TZogJqHwmwm#0] ^fugyowgh/fugya<v><pres><p2><pl><m_soft>/fugya<v><pres><p2><pl><m_rad>/fugya<v><pres><p2><pl><m_asp>/fugya<v><pres><p2><pl><m_hard>/fugya<v><ifi><p2><pl><m_soft>/fugya<v><ifi><p2><pl><m_rad>/fugya<v><ifi><p2><pl><m_asp>/fugya<v><ifi><p2><pl><m_hard>$
+[/5TZogJqHwmwm]
+[5oO9D1rKfUf4#0] ^settyn/settya<v><pres><p1><pl><m_soft>/settya<v><pres><p1><pl><m_rad>/settya<v><pres><p1><pl><m_asp>/settya<v><pres><p1><pl><m_hard>/settya<v><ifi><p1><pl><m_soft>/settya<v><ifi><p1><pl><m_rad>/settya<v><ifi><p1><pl><m_asp>/settya<v><ifi><p1><pl><m_hard>$
+[/5oO9D1rKfUf4]
+[DM106YOZeGRz#0] ^fugyons/fugya<v><pres><p3><pl><m_soft>/fugya<v><pres><p3><pl><m_rad>/fugya<v><pres><p3><pl><m_asp>/fugya<v><pres><p3><pl><m_hard>/fugya<v><ifi><p3><pl><m_soft>/fugya<v><ifi><p3><pl><m_rad>/fugya<v><ifi><p3><pl><m_asp>/fugya<v><ifi><p3><pl><m_hard>$
+[/DM106YOZeGRz]
+[Feb_y_r2YvXX#0] ^sett/settya<v><pres><p3><sg><m_soft>/settya<v><pres><p3><sg><m_rad>/settya<v><pres><p3><sg><m_asp>/settya<v><pres><p3><sg><m_hard>/settya<v><ifi><p3><sg><m_soft>/settya<v><ifi><p3><sg><m_rad>/settya<v><ifi><p3><sg><m_asp>/settya<v><ifi><p3><sg><m_hard>$
+[/Feb_y_r2YvXX]
+[Ital1_ybbOSp#0] ^fug/fugya<v><pres><p3><sg><m_soft>/fugya<v><pres><p3><sg><m_rad>/fugya<v><pres><p3><sg><m_asp>/fugya<v><pres><p3><sg><m_hard>/fugya<v><ifi><p3><sg><m_soft>/fugya<v><ifi><p3><sg><m_rad>/fugya<v><ifi><p3><sg><m_asp>/fugya<v><ifi><p3><sg><m_hard>$
+[/Ital1_ybbOSp]
+[Kq9VYKYRfdMM#0] ^fugyav/*fugyav$
+[/Kq9VYKYRfdMM]
+[L0uh05VOPvaJ#0] ^settyons/settya<v><pres><p3><pl><m_soft>/settya<v><pres><p3><pl><m_rad>/settya<v><pres><p3><pl><m_asp>/settya<v><pres><p3><pl><m_hard>/settya<v><ifi><p3><pl><m_soft>/settya<v><ifi><p3><pl><m_rad>/settya<v><ifi><p3><pl><m_asp>/settya<v><ifi><p3><pl><m_hard>$
+[/L0uh05VOPvaJ]
+[QA8go2Tettxf#0] ^fugydh/fugya<v><pres><p2><sg><m_soft>/fugya<v><pres><p2><sg><m_rad>/fugya<v><pres><p2><sg><m_asp>/fugya<v><pres><p2><sg><m_hard>/fugya<v><ifi><p2><sg><m_soft>/fugya<v><ifi><p2><sg><m_rad>/fugya<v><ifi><p2><sg><m_asp>/fugya<v><ifi><p2><sg><m_hard>$
+[/QA8go2Tettxf]
+[VnNrDZ6ONd9g#0] ^settydh/settya<v><pres><p2><sg><m_soft>/settya<v><pres><p2><sg><m_rad>/settya<v><pres><p2><sg><m_asp>/settya<v><pres><p2><sg><m_hard>/settya<v><ifi><p2><sg><m_soft>/settya<v><ifi><p2><sg><m_rad>/settya<v><ifi><p2><sg><m_asp>/settya<v><ifi><p2><sg><m_hard>$
+[/VnNrDZ6ONd9g]
+[WWCgzW1ziYJN#0] ^settyowgh/settya<v><pres><p2><pl><m_soft>/settya<v><pres><p2><pl><m_rad>/settya<v><pres><p2><pl><m_asp>/settya<v><pres><p2><pl><m_hard>/settya<v><ifi><p2><pl><m_soft>/settya<v><ifi><p2><pl><m_rad>/settya<v><ifi><p2><pl><m_asp>/settya<v><ifi><p2><pl><m_hard>$
+[/WWCgzW1ziYJN]
+[hDQbJkfAF8W4#0] ^settyav/*settyav$
+[/hDQbJkfAF8W4]
+[p41r5d85xdQk#0] ^settir/settya<v><pres><impers><m_soft>/settya<v><pres><impers><m_rad>/settya<v><pres><impers><m_asp>/settya<v><pres><impers><m_hard>/settya<v><ifi><impers><m_soft>/settya<v><ifi><impers><m_rad>/settya<v><ifi><impers><m_asp>/settya<v><ifi><impers><m_hard>$
+[/p41r5d85xdQk]
+[wOK3TAYoioK_#0] ^fugyn/fugya<v><pres><p1><pl><m_soft>/fugya<v><pres><p1><pl><m_rad>/fugya<v><pres><p1><pl><m_asp>/fugya<v><pres><p1><pl><m_hard>/fugya<v><ifi><p1><pl><m_soft>/fugya<v><ifi><p1><pl><m_rad>/fugya<v><ifi><p1><pl><m_asp>/fugya<v><ifi><p1><pl><m_hard>$
+[/wOK3TAYoioK_]

@@ -1,0 +1,20 @@
+[-krxUffPctP9#0] ^lewssowgh/*lewssowgh$
+[/-krxUffPctP9]
+[IH8qlhTRhjnG#0] ^densis/densel<v><ifi><p3><sg><m_rad>/densel<v><ifi><p3><sg><m_asp>$
+[/IH8qlhTRhjnG]
+[L3WkG19dRWMS#0] ^lewssyn/*lewssyn$
+[/L3WkG19dRWMS]
+[P57dYBQuKTjd#0] ^denssyn/*denssyn$
+[/P57dYBQuKTjd]
+[VwiXECHXZKXJ#0] ^lowssons/*lowssons$
+[/VwiXECHXZKXJ]
+[_BvfTNuTqDNJ#0] ^lewssys/lewsel<v><ifi><p2><sg><m_soft>/lewsel<v><ifi><p2><sg><m_rad>/lewsel<v><ifi><p2><sg><m_asp>/lewsel<v><ifi><p2><sg><m_hard>$
+[/_BvfTNuTqDNJ]
+[qSbMtFO2F9e5#0] ^danssons/*danssons$
+[/qSbMtFO2F9e5]
+[yBBqVmcYtNZ2#0] ^denssys/densel<v><ifi><p2><sg><m_rad>/densel<v><ifi><p2><sg><m_asp>$
+[/yBBqVmcYtNZ2]
+[yzKs98P9L_fK#0] ^lewsis/lewsel<v><ifi><p3><sg><m_soft>/lewsel<v><ifi><p3><sg><m_rad>/lewsel<v><ifi><p3><sg><m_asp>/lewsel<v><ifi><p3><sg><m_hard>$
+[/yzKs98P9L_fK]
+[zs_v45UAhUzl#0] ^denssowgh/*denssowgh$
+[/zs_v45UAhUzl]
