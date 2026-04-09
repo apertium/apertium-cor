@@ -1,10 +1,10 @@
-ha<cnjcoo> "And"
-an<det><def> "The"
-y<det><pos><p3><sg><m>y "his"
-yn<pr> "in"
-dhe<prn><inf> "to"
+ha<cnjcoo> #"And"
+an<det><def> #"The"
+y<det><pos><p3><sg><m> #"his"
+yn<pr> #"in"
+dhe<prn><inf> #"to"
 n<unk>
-ow<det><pos><p1><sg> "My"
+ow<det><pos><p1><sg> #"My"
 hag<unk>
 ev<unk>
 re<unk>
