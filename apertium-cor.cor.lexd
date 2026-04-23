@@ -408,65 +408,66 @@ LEXICON V-Irregular
 
 
 LEXICON TwoPartIrregVerbsKemeres(2)
-kemeres:{K}emerav  <ind><pres><p1><sg>:
-kemeres:{K}emerydh <ind><pres><p2><sg>:
-kemeres:{K}emmer <ind><pres><p3><sg>:
-kemeres:{K}emeryn <ind><pres><p1><pl>:
-kemeres:{K}emerowgh <ind><pres><p2><pl>:
-kemeres:{K}emerons <ind><pres><p3><pl>:
-kemeres:{K}emerir <ind><pres><impers>:
-kemeres:{K}emeris <ind><pret><p1><sg>:
-kemeres:{K}emersys <ind><pret><p2><sg>:
-kemeres:{K}emeras <ind><pret><p3><sg>:
-kemeres:{K}emersyn <ind><pret><p1><pl>:
-kemeres:{K}emersowgh <ind><pret><p2><pl>:
-kemeres:{K}emersons <ind><pret><p3><pl>:
-kemeres:{K}emeras <ind><pret><impers>:
-kemeres:{K}emeryn <ind><impf><p1><sg>:
-kemeres:{K}emerys <ind><impf><p2><sg>:
-kemeres:{K}emeri <ind><impf><p3><sg>:
-kemeres:{K}emeryn <ind><impf><p1><pl>:
-kemeres:{K}emerewgh <ind><impf><p2><pl>:
-kemeres:{K}emerens <ind><impf><p3><pl>:
-kemeres:{K}emerys <ind><impf><impers>:
-kemeres:{K}emersen <ind><plup><p1><sg>:
-kemeres:{K}erses <ind><plup><p2><sg>:
-kemeres:{K}emersa <ind><plup><p3><sg>
-kemeres:{K}emersen <ind><plup><p1><pl>:
-kemeres:{K}emersewgh <ind><plup><p2><pl>:
-kemeres:{K}emersens <ind><plup><p3><pl>:
-kemeres:{K}emersys <ind><plup><impers>:
-kemeres:{K}emerriv <sub_pres><p1><sg>:
-kemeres:{K}emerri <sub_pres><p2><sg>:
-kemeres:{K}emerro <sub_pres><p3><sg>:
-kemeres:{K}emerryn <sub_pres><p1><pl>:
-kemeres:{K}emerrowgh <sub_pres><p2><pl>:
-kemeres:{K}emerrons <sub_pres><p3><pl>
-kemeres:{K}emerrer <sub_pres><impers>:
-kemeres:{K}emerren <sub_impf><p1><sg>:
-kemeres:{K}emerres <sub_impf><p2><sg>:
-kemeres:{K}emerra <sub_impf><p3><sg>:
-kemeres:{K}emerren <sub_impf><p1><pl>:
-kemeres:{K}emerrewgh <sub_impf><p2><pl>:
-kemeres:{K}emerrens <sub_impf><p3><pl>:
-kemeres:{K}emerrys <sub_impf><impers>:
-kemeres:{K}emmer <imper><p2><sg>:
-kemeres:{K}emeres <imper><p3><sg>:
-kemeres:{K}emeryn <imper><p1><pl>:
-kemeres:{K}emerewgh <imper><p2><pl>:
-kemeres:{K}emerens <imper><p3><pl>:
-kemeres:ow{K}emeres <part><pres>
-kemeres:{K}emerys <vadj>:
+kemeres:{K}emerav       <ind><pres><p1><sg>:
+kemeres:{K}emerydh      <ind><pres><p2><sg>:
+kemeres:{K}emmer        <ind><pres><p3><sg>:
+kemeres:{K}emeryn       <ind><pres><p1><pl>:
+kemeres:{K}emerowgh     <ind><pres><p2><pl>:
+kemeres:{K}emerons      <ind><pres><p3><pl>:
+kemeres:{K}emerir       <ind><pres><impers>:
+kemeres:{K}emeris       <ind><pret><p1><sg>:
+kemeres:{K}emersys      <ind><pret><p2><sg>:
+kemeres:{K}emeras       <ind><pret><p3><sg>:
+kemeres:{K}emersyn      <ind><pret><p1><pl>:
+kemeres:{K}emersowgh    <ind><pret><p2><pl>:
+kemeres:{K}emersons     <ind><pret><p3><pl>:
+kemeres:{K}emeras       <ind><pret><impers>:
+kemeres:{K}emeryn       <ind><impf><p1><sg>:
+kemeres:{K}emerys       <ind><impf><p2><sg>:
+kemeres:{K}emeri        <ind><impf><p3><sg>:
+kemeres:{K}emeryn       <ind><impf><p1><pl>:
+kemeres:{K}emerewgh     <ind><impf><p2><pl>:
+kemeres:{K}emerens      <ind><impf><p3><pl>:
+kemeres:{K}emerys       <ind><impf><impers>:
+kemeres:{K}emersen      <ind><plup><p1><sg>:
+kemeres:{K}erses        <ind><plup><p2><sg>:
+kemeres:{K}emersa       <ind><plup><p3><sg>
+kemeres:{K}emersen      <ind><plup><p1><pl>:
+kemeres:{K}emersewgh    <ind><plup><p2><pl>:
+kemeres:{K}emersens     <ind><plup><p3><pl>:
+kemeres:{K}emersys      <ind><plup><impers>:
+kemeres:{K}emerriv      <sub_pres><p1><sg>:
+kemeres:{K}emerri       <sub_pres><p2><sg>:
+kemeres:{K}emerro       <sub_pres><p3><sg>:
+kemeres:{K}emerryn      <sub_pres><p1><pl>:
+kemeres:{K}emerrowgh    <sub_pres><p2><pl>:
+kemeres:{K}emerrons     <sub_pres><p3><pl>
+kemeres:{K}emerrer      <sub_pres><impers>:
+kemeres:{K}emerren      <sub_impf><p1><sg>:
+kemeres:{K}emerres      <sub_impf><p2><sg>:
+kemeres:{K}emerra       <sub_impf><p3><sg>:
+kemeres:{K}emerren      <sub_impf><p1><pl>:
+kemeres:{K}emerrewgh    <sub_impf><p2><pl>:
+kemeres:{K}emerrens     <sub_impf><p3><pl>:
+kemeres:{K}emerrys      <sub_impf><impers>:
+kemeres:{K}emmer        <imper><p2><sg>:
+kemeres:{K}emeres       <imper><p3><sg>:
+kemeres:{K}emeryn       <imper><p1><pl>:
+kemeres:{K}emerewgh     <imper><p2><pl>:
+kemeres:{K}emerens      <imper><p3><pl>:
+kemeres:ow{K}emeres     <part><pres>
+kemeres:{K}emerys       <vadj>:
 
 LEXICON TwoPartIrregVerbsKemeresEndings
 
-\ euth:\ euth   #Panic
-\ meth:\ meth   #Embarrassed
-\ merci:\ merci #Mercy
-\ own:\ own     #Fright
-\ with:\ with   #Care
-
-
+\ euth:\ euth       #Panic
+\ meth:\ meth       #Embarrassed
+\ merci:\ merci     #Mercy
+\ own:\ own         #Fright
+\ with:\ with       #Care
+\ rann:\ rann       #Part
+\ sorr:\ sorr       #Umbrage
+\ truedh:\ truedh   #Pity
 
 LEXICON V-Stems
 
@@ -527,7 +528,42 @@ deg:deg
 
 LEXICON Pronoun(2)
 # --- First Person Singular ---
-my:my   <pers><p1><sg><subj>:
+my:my <pers><p1><sg><subj>: #I
+my:ow <pers><p1><sg><poss>: #My
+'m:my <red><p1><sg>: #Me
+
+# --- Second Person Singular ---
+
+ty:ty <prn><p2><sg><subj>: #You
+dhe:ty <poss><p2><sg>: #Yours
+'dh:ty <red><p2><sg>: 
+
+# --- Third Person Singular ---
+
+ev:ev <prn><p3><m><sg><subj>:
+y:ev  <poss><p3><m><sg>:
+'y:ev <red><p3><sg>:
+
+hi:hi <prn><p3><f><sg><subj>:
+{h}y:hwi <poss><p3><f><sg>:
+'y:hwi <red><p3><sg>:
+
+# --- First Person Plural ---
+
+ni:ni <prn><p1><pl><subj>:
+agan:ni <poss><p1><pl>:
+'gan:ni <red><p1><pl>:
+# --- Second Person Plural ---
+
+hwi:hwi <prn><p2><pl><subj>:
+agas:hwi <poss><p2><pl>:
+'gas:hwi <red><p1><sg>:
+
+# --- Third Person Plural ---
+
+i:i <prn><p3><pl><subj>:
+aga:i <poss><p3><pl>:
+'ga:i <red><p1><sg>:
 
 
 neb\ a:neb\ a   <rel>:
