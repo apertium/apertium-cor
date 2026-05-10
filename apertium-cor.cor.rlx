@@ -1,16 +1,92 @@
-# Firstly, we need to define what tags should be considered sentence delimiters. For this example, only full stop is set as delimiter.
-DELIMITERS = "<.>" ;
 
-# We can define sets for common tag clusters
-# LIST Case = (n s) (n p) ; # A set that matches either a Noun Singular or a Noun Plural
+# Constraint-Grammar disambiguator for Cornish (cor)
+# Wiki: https://wikis.swarthmore.edu/ling073/Kernewek_and_English/Ambiguity_resolution
+
+# Sentence delimiters
+DELIMITERS = "<.>" "<!>" "<?>" "<;>" ;
+
+##############################################################################
+##  LISTS                                                                   ##
+##############################################################################
+
+# Tag-set lists used in the contextual tests below.
+LIST Det      = det (det def) (det idf) (det dem) (det itg) ;
+LIST Pr       = pr ;
+LIST Prn      = prn (prn pers) (prn dem) ;
+LIST Adv      = adv ;
+LIST N        = n (n sg) (n pl) ;
+LIST Vfin     = (v pres) (v ifi) (v pii) (v fut) (v imp) ;
+
+# Lemma lists.
+LIST GallosFinite = "gallav" "gyllydh" "gyll" "yll" "gyllyn" "gyllowgh" "gyllons" "gyllir" ;
+LIST KeparHa      = "kepar" ;
+
+##############################################################################
+##  SECTION                                                                 ##
+##############################################################################
 
 SECTION
-# If there is a singular noun to the right, I cannot be a verb or noun.
-# REMOVE (n) OR (v) IF (1 (n s)) ;
 
-# If there is a conjunction followed by a certain cohort of the same CASE as me, choose me.
-# SELECT $$Case IF (1 (cnjcoo) LINK 1C $$Case) ;
+# ------------------------------------------------------------------------
+# 1. lever : "book" (n.sg) vs. lever (3sg.pres of leverel "to say")
+# ------------------------------------------------------------------------
+# Test cohorts:
+#   ^Lever/lever<n><sg>/leverel<v><pres><p3><sg>$ ^Yakob/Yakob<np>$  -> noun
+#   ^a/a<rel>$ ^lever/lever<n><sg>/leverel<v><pres><p3><sg>$ ^dhedhi/...$ -> verb
 
+# C1: If lever is preceded by a determiner, choose the noun reading.
+#     (Determiners select an NP, not a finite verb.)
+SELECT (n) IF (0 ("lever")) (-1 Det) ;
+
+# C2: If lever is preceded by the relative/preverbal "a" or by any pronoun,
+#     choose the verb reading. (The construction `<prn> a <v>` is the
+#     canonical Cornish periphrastic affirmative.)
+SELECT (v) IF (0 ("lever")) (-1 ("a") OR Prn) ;
+
+# ------------------------------------------------------------------------
+# 2. nebes : "some" (n.sg) vs. "some" (adj) vs. "a little/a few" (adv)
+# ------------------------------------------------------------------------
+# Test cohorts:
+#   nebes a'n frut          -> noun ("some of the fruit")
+#   nebes dedhyow           -> adj  ("some days")
+#   kepar ha nebes dedhyow  -> adv  ("like a few days")
+
+# C3: If a noun follows immediately, prefer the adjective reading
+#     (adjectival modifier of head noun).
+SELECT (adj) IF (0 ("nebes")) (1 N) ;
+
+# C4: If preceded by `kepar ha` or by another adverb, prefer the adverb reading.
+SELECT (adv) IF (0 ("nebes")) (-1 ("ha")) (-2 KeparHa) ;
+SELECT (adv) IF (0 ("nebes")) (-1 Adv) ;
+
+# C5: Default — bare nebes (no following noun, not after kepar ha) is the
+#     indefinite quantifier "some (of)" -> noun.
+SELECT (n) IF (0 ("nebes")) (NOT 1 N) (NOT -2 KeparHa) ;
+
+# ------------------------------------------------------------------------
+# 3. gallos : "ability" (n.sg) vs. "to be able" (v.inf)
+# ------------------------------------------------------------------------
+# Test cohorts:
+#   gans gallos meur      -> noun ("with great might")
+#   yll gallos gul        -> verb ("can be-able to do")
+
+# C6: If preceded by a preposition or determiner, choose the noun reading.
+#     (Prepositions and determiners select an NP, not an infinitive.)
+SELECT (n) IF (0 ("gallos")) (-1 Pr OR Det) ;
+
+# C7: If preceded by a finite form of gallos itself, choose the infinitive
+#     verb reading. (Modal-plus-infinitive: "I can be-able to do".)
+SELECT (v) IF (0 ("gallos")) (-1 GallosFinite) ;
+
+# C8: Default — choose the noun reading for gallos.
+SELECT (n) IF (0 ("gallos")) (NOT -1 GallosFinite) (NOT -1 Pr) (NOT -1 Det) ;
+
+# After a determiner the head must be nominal so remove finite verb readings
+# from any cohort that immediately follows a determiner.
+REMOVE Vfin IF (-1 Det) ;
+
+# After a preposition, prefer nominal readings over verbal ones.
+SELECT N IF (-1 Pr) (0 N OR Vfin) ;
 # Resources:
 # http://visl.sdu.dk/cg3.html
 # http://groups.google.com/group/constraint-grammar

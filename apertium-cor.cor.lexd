@@ -56,6 +56,8 @@ Prepositions [<pr>:]
 Adverbs [<adv>:]
 Determiners(1) [<det>:] Determiners(2)
 Interjections [<ij>:]
+Particles [<rel>:]
+
 
 PATTERN Nouns
 NounRoot(1)[sgN] [<n>:] NounRoot(3) [<sg>:] Mutations
@@ -137,9 +139,14 @@ bagas:{P}ara                    :{P}arys            <m>: # Group    Dir/LR
 Penn\-seythen:{P}enn\-seythen   :{P}ennseythennyow  <m>: # Weekend
 Penn\-seythen:{P}edn\-seythen   :{P}edn\-seythednow <m>: # Weekedn Dir/LR
 chons:{Ch}{h}ons                :{Ch}{h}onsyow      <m>: # Chance/Opportunity
-
-
-
+lever:lever                     :leveryow           <m>: # Book
+gwiryonedh:{G}{w}iryonedh       :{G}{w}iryonedhow   <m>: # Truth
+lev:lev                         :levow              <m>: # voice
+arlodh:arlodh                   :arlydhi            <m>: # lord
+blas:{B}las                     :{B}lasow           <m>: # smell
+dillas:{D}{h}illas              :{D}{h}ilasen       <m>: # clothes 
+tylda:{T}{h}ylda                :{T}{h}yldow        <m>: # tent  
+prys:{P}rys                     :{P}resyow          <m>: # time
 
 LEXICON V-Pres
 
@@ -500,7 +507,7 @@ ynia:ynni[a]                    # "Urge/Encourage Dir/LR
 usya:us[ya]                     # "Use/WearOut/Utilise"
 gwellhe:{G}well[he]             # "Improve"
 kewsel:{K}ews[el]               # "Speak"
-
+leverel:lever[i]                # "Say"
 
 LEXICON V-Stems-Irregular
 bos:[bos]                       # "Be"
@@ -664,6 +671,10 @@ der:der # On/Through/ByMeansOf
 dhe:dhe # To/For/At
 rag:rag # For/From
 
+LEXICON PossedPrepositions
+a<pr>+ev<prn><pers><p3><m><sg>:anodho
+
+
 LEXICON Interjections
 ottomma:ottomma # LookHere
 
@@ -677,7 +688,8 @@ treweythyow:{T}{h}reweythyow    # Sometimes
 nebes:nebes                     # A Little
 omma:omma                       # Here
 
-
+LEXICON Particles
+a:a # Affirmative/relative particle
 
 LEXICON Punctuation
 
